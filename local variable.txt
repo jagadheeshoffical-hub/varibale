@@ -1,0 +1,22 @@
+public class Main {  
+    public static void main(String[] args)  
+    {  
+        int a = 10; 
+        int b = 15;
+        float f = 12;
+        long L = 10049898557L;
+        double d = 123.3456;
+        char C = 'j';
+        System.out.println("a+b =" + (a+b));
+        System.out.println("a-b =" + (a-b));
+        System.out.println("a*b =" + (a*b));
+        System.out.println("a/b =" + (a/b));
+        System.out.println("a%b =" + (a%b));
+        System.out.println("Float Number =" + (f));
+        System.out.println("Long Number =" + (L));
+        System.out.println("Double =" + (d));
+        System.out.println("Character value= " + (C));
+
+        
+            }  
+}  
