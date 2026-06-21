@@ -1,0 +1,15 @@
+class InstanceVariable {   
+    public String name = "Jagadheesh";  
+    public int age=19;  
+    double mark=89.9;  
+
+}
+public class Main{
+    public static void main(String[] args)  
+    {  
+       InstanceVariable object = new InstanceVariable();  
+        System.out.println("Student Name is: " + object.name);  
+        System.out.println("Age: "+ object.age);  
+        System.out.println("Mark:"+ object.mark);
+    }  
+} 
